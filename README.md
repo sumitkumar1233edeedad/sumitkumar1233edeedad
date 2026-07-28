@@ -195,6 +195,20 @@ class SumitSohal:
   </td>
 </tr>
 
+<tr>
+    <td width="50%" valign="top">
+    <h3>IgnisGuard AI</h3>
+    <p>A real-time fire and smoke detection system powered by a custom-trained YOLOv8 model with a Django web backend. </p>
+    <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+    <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=yolo&logoColor=black"/>
+    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white"/>
+    <br/><br/>
+    <a href="https://ignisguard-ai.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-00D9FF?style=for-the-badge&logoColor=black"/></a>
+    <a href="https://github.com/sumitkumar1233edeedad/IgnisGuard-AI"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github"/></a>
+</td>
+</tr>
+
 </table>
 
 ---
