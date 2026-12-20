@@ -31,41 +31,49 @@ class SumitSohal:
         print("Thanks for stopping by — let's build something incredible together.")
 ```
 
+## 🛠️ Core Stack
+
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" height="48" />
+</p>
+
+### Backend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django,fastapi&theme=dark" />
+  <img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="48" />
+</p>
+
+### Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" />
+</p>
+
+### Development Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark" />
+</p>
+
 ---
- <h2 align="center">🛠️ Tech Stack</h2>
 
-<h3 align="center">Languages & Data</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,numpy,pandas,sklearn&theme=dark" />
+## 🚀 Currently Exploring
+
+### AI & Agentic AI
+<p align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-FF6F00?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM%20Integration-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-00D9FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI%20Agents-8A2BE2?style=for-the-badge" />
 </p>
 
-<h3 align="center">AI / ML & Deep Learning</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
+### Programming Language
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=rust&theme=dark" />
 </p>
-
-<h3 align="center">Generative AI & Agentic AI</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-00D9FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI%20Agents-8A2BE2?style=flat-square" />
-</p>
-
-<h3 align="center">Backend & APIs</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,postgres,mongodb,redis,docker&theme=dark" />
-</p>
-
-<h3 align="center">Tools & Platforms</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,aws&theme=dark" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
-</p>
----
 
 ## GitHub Stats
 
@@ -90,17 +98,7 @@ class SumitSohal:
 
 </div>
 
----
 
-## GitHub Trophies
-
-<div align="center">
-
-![trophy](https://github-profile-trophy.vercel.app/?username=sumitkumar1233edeedad&theme=radical&no-frame=true&row=1&column=7&margin-w=8)
-
-</div>
-
----
 
 ## Let's Connect
 
