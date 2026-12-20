@@ -90,11 +90,6 @@ class SumitKumar:
 <img src="https://streak-stats.demolab.com?user=sumitkumar1233edeedad&theme=radical&hide_border=true&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" width="60%" />
 
 <br/>
-
-### Contribution Graph
-<img src="https://github-readme-stats.vercel.app/api?username=sumitkumar1233edeedad&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff" width="48%" />
-j
-
 </div>
 
 ---
