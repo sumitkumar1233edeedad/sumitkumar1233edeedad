@@ -93,9 +93,7 @@ class SumitKumar:
 
 ### Contribution Graph
 <img src="https://github-readme-stats.vercel.app/api?username=sumitkumar1233edeedad&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff" width="48%" />
-
-### Contribution Snake
-<img src="https://ghchart.rshah.org/00d9ff/sumitkumar1233edeedad" width="95%" alt="Contribution calendar" />
+j
 
 </div>
 
