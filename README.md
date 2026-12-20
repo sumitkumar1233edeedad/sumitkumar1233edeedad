@@ -6,7 +6,6 @@
 
 BCA student from India. I train machine learning models and ship them as working web apps.
 
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=firefox&logoColor=black)](https://builtbyvanshu.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/sumit-kumar-ml/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sumitkumar1233edeedad)
