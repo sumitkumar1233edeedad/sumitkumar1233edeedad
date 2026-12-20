@@ -78,16 +78,24 @@ class SumitKumar:
   <img src="https://skillicons.dev/icons?i=rust&theme=dark" />
 </p>
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sumitkumar1233edeedad&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumitkumar1233edeedad&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=ffffff" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=sumitkumar1233edeedad&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff&count_private=true&include_all_commits=true&cache_seconds=86400" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumitkumar1233edeedad&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=ffffff&cache_seconds=86400" width="48%" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=sumitkumar1233edeedad&theme=radical&hide_border=true&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" width="60%" />
+
+<br/>
+
+### Contribution Graph
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sumitkumar1233edeedad&theme=react-dark&hide_border=true&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true" width="95%" />
+
+### Contribution Snake
+<img src="https://raw.githubusercontent.com/sumitkumar1233edeedad/sumitkumar1233edeedad/output/github-snake-dark.svg" width="95%" />
 
 </div>
 
