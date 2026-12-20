@@ -82,7 +82,7 @@ class SumitKumar:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sumitkumar1233edeedad&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff&count_private=true&include_all_commits=true&cache_seconds=86400" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=sumitkumar1233edeedad&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff&v=2" width="48%" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumitkumar1233edeedad&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=ffffff&cache_seconds=86400" width="48%" />
 
 <br/>
