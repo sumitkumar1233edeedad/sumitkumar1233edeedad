@@ -18,17 +18,20 @@
 ## About Me
 
 ```python
-class SumitSohal:
+class SumitKumar:
     def __init__(self):
-        self.name     = "Sumit kumar"
+        self.name     = "Sumit Kumar"
         self.degree   = "BCA — Bachelor of Computer Applications"
-        self.role     = "Aspiring Data Scientist & AI Researcher"
+        self.role     = "Software Engineer | Backend & Generative AI Developer"
         self.location = "India"
-        self.learning = ["Deep Learning", "NLP", "Computer Vision", "Model Deployment"]
-        self.goal     = "AI Researcher @ OpenAI / DeepMind"
+        self.core     = ["Python", "Django", "FastAPI", "REST APIs", "PostgreSQL", "Docker"]
+        self.learning = ["LangChain", "LangGraph", "RAG", "AI Agents", "Rust"]
+        self.goal     = "Build production-ready AI systems that solve real problems"
 
     def say_hi(self):
         print("Thanks for stopping by — let's build something incredible together.")
+
+        
 ```
 
 ## 🛠️ Core Stack
@@ -89,16 +92,6 @@ class SumitSohal:
 </div>
 
 ---
-
-## Contribution Graph
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sumitkumar1233edeedad&theme=react-dark&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&hide_border=true)
-
-</div>
-
-
 
 ## Let's Connect
 
